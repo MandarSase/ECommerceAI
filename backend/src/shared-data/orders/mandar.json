@@ -1,0 +1,31 @@
+[
+  {
+    "id": "766e3034-9c01-4785-ac36-252d11611210",
+    "items": [
+      {
+        "id": "t1",
+        "name": "Wireless Mouse",
+        "price": 700,
+        "currency": "INR",
+        "quantity": 1
+      },
+      {
+        "id": "t3",
+        "name": "Keyboard",
+        "price": 900,
+        "currency": "INR",
+        "quantity": 1
+      },
+      {
+        "id": "t17",
+        "name": "HDMI Cable",
+        "price": 500,
+        "currency": "INR",
+        "quantity": 1
+      }
+    ],
+    "total": 2100,
+    "currency": "INR",
+    "created_at": "2025-11-30T20:10:35.763868"
+  }
+]
